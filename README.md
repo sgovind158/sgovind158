@@ -61,11 +61,6 @@ I'm a software developer from **Indore, India**, with **3+ years of professional
 
 ## Featured Projects
 
-### [DocuMind — AI Knowledge Workspace](https://github.com/sgovind158/chat-v2)
-An AI-powered knowledge workspace concept for organizing files, folders and projects, then asking questions against that knowledge through a RAG-inspired workflow.
-
-**Focus:** Document workflows, contextual retrieval, AI chat experience and collaboration.
-
 ### [Restroworks — Restaurant Management Platform](https://github.com/sgovind158/restroworks)
 A restaurant management platform with a Next.js frontend and Payload CMS backend powered by MongoDB.
 
