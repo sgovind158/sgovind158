@@ -4,9 +4,10 @@
 
 ### Hi, I'm Govind Sahu 👋
 
-**Full Stack Developer | React · Next.js · Node.js · Express · MongoDB | AI Engineering**
+**Full Stack Developer | Web Application Engineering | AI & Data Science**
 
-I build end-to-end web applications, connecting modern user interfaces with backend services, APIs and databases. I’m also exploring AI-powered product development.
+I build end-to-end web applications across frontend, backend, APIs and databases, and develop AI-powered product experiences.
+
 
 <p>
 <a href="https://govind-sahu-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
