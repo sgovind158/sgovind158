@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Govind Sahu — Full Stack Developer and AI Enthusiast</title>
+<desc id="desc">A modern dark developer banner with a code editor illustration and subtle blue violet accents.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#172554"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#cbd5e1" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+<rect width="8" height="300" rx="4" fill="url(#accent)"/><circle cx="1050" cy="140" r="190" fill="#6366f1" opacity=".12"/>
+<text x="70" y="76" fill="#7dd3fc" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">FULL STACK DEVELOPMENT  /  AI &amp; DATA SCIENCE</text>
+<text x="68" y="145" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">Govind Sahu</text>
+<text x="72" y="190" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="22">React · Next.js · Node.js · Python · Generative AI</text>
+<rect x="72" y="224" width="225" height="38" rx="19" fill="#172554" stroke="#60a5fa" stroke-opacity=".7"/>
+<circle cx="94" cy="243" r="5" fill="#38bdf8"/><text x="109" y="249" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">Building. Learning. Shipping.</text>
+<g transform="translate(770 62)">
+ <rect width="350" height="180" rx="14" fill="#080d1a" stroke="#475569" stroke-width="1.5"/>
+ <path d="M0 40H350" stroke="#334155"/><circle cx="22" cy="20" r="5" fill="#fb7185"/><circle cx="42" cy="20" r="5" fill="#fbbf24"/><circle cx="62" cy="20" r="5" fill="#34d399"/>
+ <text x="24" y="76" fill="#93c5fd" font-family="monospace" font-size="16">const developer = {</text>
+ <text x="44" y="105" fill="#c4b5fd" font-family="monospace" font-size="15">focus: "Full Stack + AI",</text>
+ <text x="44" y="132" fill="#c4b5fd" font-family="monospace" font-size="15">learning: "Every day",</text>
+ <text x="24" y="160" fill="#93c5fd" font-family="monospace" font-size="16">};</text>
+</g></svg>
