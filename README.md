@@ -1,77 +1,75 @@
+# Hi, I'm Govind Sahu 👋
 
+### Full Stack Developer | AI & Data Science Enthusiast
 
+I’m a software developer with **3+ years of experience in frontend development**, building responsive, accessible, and SEO-friendly web applications. I work mainly with **React, Next.js, JavaScript, and TypeScript**, and I’m strengthening my backend skills while exploring **AI, Data Science, and Generative AI**.
 
+- 🔭 Focused on building full-stack applications with **Next.js, Node.js, and databases**
+- 🌱 Learning **Python, SQL, Machine Learning, LLMs, and RAG**
+- 💡 Interested in **REST APIs, authentication, database design, and AI-powered products**
+- 🤝 Open to collaborating on meaningful web and AI projects
+- 📫 Reach me at **[govindsahu2842@gmail.com](mailto:govindsahu2842@gmail.com)**
 
+---
 
-<h1 align="center">नमस्ते 👋, I'm Govind Sahu</h1>
+## Tech Stack
 
-<h3 align="center">A passionate fullstack developer from India</h3>
+**Frontend**
+<br/>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sgovind158&label=Profile%20views&color=0e75b6&style=flat" alt="sgovind158" /> </p>
+**Backend & Databases**
+<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=for-the-badge&logo=payloadcms&logoColor=white)
 
-- 🌱 I’m currently learning **new technologies in Web Development**
+**AI & Data Science — Learning**
+<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
 
-- 👯 I’m looking to collaborate on **OpenSource Projects**
+**Tools**
+<br/>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-- 💬 Ask me about **HTML, CSS, JavaScript, Next.js, React, Redux, Redux Toolkit, Node.js**
+---
 
-- 📫 How to reach me **govindsahu2842@gmail.com**
+## Featured Projects
 
-- ⚡ Fun fact **I cannot live without Internet.**
+### [Restroworks](https://github.com/sgovind158/restroworks)
+A restaurant management platform built with Next.js and Payload CMS, featuring a MongoDB-backed content system, REST APIs, admin panel, authentication, and localization.
 
+**Tech:** Next.js, React, TypeScript, Payload CMS, Node.js, MongoDB, Tailwind CSS
 
+### [LinkedIn Profile Finder](https://github.com/sgovind158/Linkedin_Profile_Finder)
+A Chrome extension that displays LinkedIn profile details and uses the Hunter.io API to find professional email information.
 
-<p align="left">
-    <a href="https://www.linkedin.com/in/govind-sahu-4618881b2/">
-        <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="https://www.linkedin.com/in/govind-sahu-4618881b2/" />
-    </a>
-    <a href="https://twitter.com/govinds31">
-        <img align="center" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="https://twitter.com/govinds31" />
-    </a>
-    <a title="govindsahu2842@gmail.com" href="mailto:govindsahu2842@gmail.com">
-        <img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="govindsahu2842@gmail.com" />
-    </a>
-     <a href="https://www.youtube.com/channel/UC6P-ZR9a6xQpj1jTFdhjyOw">
-        <img align="center" src="https://img.shields.io/badge/Youtube-D14836?style=for-the-badge&logo=youtube&logoColor=white" alt="https://www.youtube.com/channel/UC6P-ZR9a6xQpj1jTFdhjyOw" />
-    </a>
-    
-    
+**Tech:** JavaScript, Chrome Extensions API, HTML, CSS, Hunter.io API
 
-   
-</p>
+### [Data Science & Machine Learning](https://github.com/sgovind158/Datascience_and_machinelearning)
+My learning repository for Data Science and Machine Learning practice.
 
-## 🛠 Skills
+---
 
+## Connect With Me
 
-<p>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3" />
-    <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="bootstrap" />
-    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="javascript" />
-    <img src="https://img.shields.io/badge/TypeScript-1572B6?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript" />
-     <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="reactjs" />
-    <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="redux" />
-    <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="material-ui" />
-    <img src="https://img.shields.io/badge/Chakra%20UI-3bc7bd?style=for-the-badge&logo=chakraui&logoColor=white" alt="chakra-ui" />
-    <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="postman" />
-    <img src="https://img.shields.io/badge/Git-f44d27?style=for-the-badge&logo=git&logoColor=white" alt="git" />
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-    <!-- Tailwind CSS -->
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-<!-- Next.js -->
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-<!-- Redux Toolkit -->
-<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
-<!-- DaisyUI -->
-<img src="https://img.shields.io/badge/DaisyUI-4F46E5?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="DaisyUI" />
-<!-- Sass -->
-<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/govind-sahu-4618881b2/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://govind-sahu-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:govindsahu2842@gmail.com)
 
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sgovind158&show_icons=true&locale=en&layout=compact" alt="sgovind158" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sgovind158&show_icons=true&locale=en" alt="sgovind158" /></p>
-
+*Currently growing from frontend development into full-stack engineering and AI-powered application development.*
