@@ -1,75 +1,135 @@
-# Hi, I'm Govind Sahu 👋
+<div align="center">
 
-### Full Stack Developer | AI & Data Science Enthusiast
+<img src="./assets/profile-header.svg" width="100%" alt="Govind Sahu — Full Stack Developer and AI Enthusiast" />
 
-I’m a software developer with **3+ years of experience in frontend development**, building responsive, accessible, and SEO-friendly web applications. I work mainly with **React, Next.js, JavaScript, and TypeScript**, and I’m strengthening my backend skills while exploring **AI, Data Science, and Generative AI**.
+### Hi, I'm Govind 👋
 
-- 🔭 Focused on building full-stack applications with **Next.js, Node.js, and databases**
-- 🌱 Learning **Python, SQL, Machine Learning, LLMs, and RAG**
-- 💡 Interested in **REST APIs, authentication, database design, and AI-powered products**
-- 🤝 Open to collaborating on meaningful web and AI projects
-- 📫 Reach me at **[govindsahu2842@gmail.com](mailto:govindsahu2842@gmail.com)**
+**Frontend Developer | Growing into Full Stack Engineering | AI & Data Science Enthusiast**
 
----
+I build responsive web experiences with React and Next.js, and I’m expanding into backend engineering and AI-powered applications.
 
-## Tech Stack
+<p>
+  <a href="https://govind-sahu-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/govind-sahu-4618881b2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:govindsahu2842@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-**Frontend**
-<br/>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-
-**Backend & Databases**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=for-the-badge&logo=payloadcms&logoColor=white)
-
-**AI & Data Science — Learning**
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-
-**Tools**
-<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+</div>
 
 ---
 
-## Featured Projects
+## 👨‍💻 About Me
 
-### [Restroworks](https://github.com/sgovind158/restroworks)
-A restaurant management platform built with Next.js and Payload CMS, featuring a MongoDB-backed content system, REST APIs, admin panel, authentication, and localization.
+I'm a developer from **Indore, India**, with **3+ years of professional frontend development experience**.
 
-**Tech:** Next.js, React, TypeScript, Payload CMS, Node.js, MongoDB, Tailwind CSS
-
-### [LinkedIn Profile Finder](https://github.com/sgovind158/Linkedin_Profile_Finder)
-A Chrome extension that displays LinkedIn profile details and uses the Hunter.io API to find professional email information.
-
-**Tech:** JavaScript, Chrome Extensions API, HTML, CSS, Hunter.io API
-
-### [Data Science & Machine Learning](https://github.com/sgovind158/Datascience_and_machinelearning)
-My learning repository for Data Science and Machine Learning practice.
+- ⚛️ Built responsive, SEO-friendly web applications using React, Next.js, JavaScript and TypeScript.
+- 🧩 Worked with CMS integrations, REST APIs, forms, payment integrations and performance improvements.
+- 🔧 Currently strengthening backend engineering with Node.js, Express.js, API design, authentication and databases.
+- 🤖 Exploring Python, SQL, Data Science, Generative AI, LLMs and Retrieval-Augmented Generation (RAG).
+- 🚀 Interested in building complete products that combine strong user experiences, reliable backend systems and useful AI features.
+- 🤝 Open to collaborating on practical Full Stack and AI projects.
 
 ---
 
-## Connect With Me
+## 🧰 Technology Stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/govind-sahu-4618881b2/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://govind-sahu-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:govindsahu2842@gmail.com)
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind and Redux" />
+</p>
+
+### Backend & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" alt="Node.js, Express and NestJS" />
+  <br/>
+  <img src="https://img.shields.io/badge/REST%20APIs-0F766E?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Payload%20CMS-111827?style=for-the-badge" alt="Payload CMS" />
+</p>
+
+### Databases & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,python" alt="MongoDB, MySQL, Firebase and Python" />
+</p>
+
+### AI & Data Science
+<p>
+  <img src="https://img.shields.io/badge/Generative%20AI-6D28D9?style=for-the-badge" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/LLMs-4338CA?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode,wordpress" alt="Git, GitHub, Postman, Vercel, VS Code and WordPress" />
+</p>
 
 ---
 
-*Currently growing from frontend development into full-stack engineering and AI-powered application development.*
+## 🏗️ Selected Projects
+
+### 🤖 [DocuMind — AI Knowledge Workspace](https://github.com/sgovind158/chat-v2)
+An AI-powered knowledge workspace concept for organizing files and folders, asking questions about documents, and exploring contextual answers with a RAG-based workflow.
+
+**Focus:** AI application workflows, document organization, contextual retrieval, chat interface and collaboration.
+
+### 🍽️ [Restroworks](https://github.com/sgovind158/restroworks)
+A restaurant management platform with a Next.js frontend and Payload CMS backend powered by MongoDB.
+
+**Features:** Dynamic content management, localization, admin panel, authentication, REST APIs and SEO-friendly pages.
+
+**Tech:** Next.js, React, TypeScript, Payload CMS, Node.js, MongoDB, Tailwind CSS.
+
+### 🔎 [LinkedIn Profile Finder](https://github.com/sgovind158/Linkedin_Profile_Finder)
+A Chrome extension that displays LinkedIn profile details and uses the Hunter.io API to look up professional email information.
+
+**Tech:** JavaScript, Chrome Extensions API, HTML, CSS and Hunter.io API.
+
+### 🎬 [Shakti Line Productions](https://github.com/sgovind158/Shakti-Line-Productions)
+A web project for a film and production business, built with Next.js.
+
+**Tech:** Next.js, React and Tailwind CSS.
+
+---
+
+## 🎯 Current Engineering Focus
+
+| Area | What I'm working on |
+|---|---|
+| Backend Engineering | Node.js, Express.js, REST API design, authentication |
+| Databases | MongoDB, SQL, data modelling and queries |
+| Full Stack | Connecting frontend applications with backend services |
+| AI Engineering | Python, LLM fundamentals, RAG and AI application workflows |
+| Data Science | Python, SQL, statistics and machine learning foundations |
+| Engineering Practice | Git, debugging, clean code and problem solving |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sgovind158&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgovind158&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <br/>
+  <img width="95%" src="https://streak-stats.demolab.com?user=sgovind158&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/govind-sahu-4618881b2/"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" /></a>
+<a href="https://govind-sahu-portfolio.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="42" alt="Portfolio" /></a>
+<a href="mailto:govindsahu2842@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sgovind158&label=Profile%20Views&color=2563EB&style=flat" alt="Profile views" />
+
+<br/><br/>
+
+**Build useful things. Keep learning. Make progress every day.**
+
+</div>
